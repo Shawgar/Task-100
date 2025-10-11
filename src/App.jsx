@@ -34,21 +34,21 @@ function Hero() {
       <div className="absolute bottom-6 md:bottom-8 min-lg:bottom-10 left-5 md:left-8 min-lg:left-12">
         <a href="#">
           <img
-            src="public/facebook.png"
+            src="/public/facebook.png"
             className="mb-5 w-4 md:w-5 min-lg:w-6 "
             alt="logo"
           />{" "}
         </a>
         <a href="#">
           <img
-            src="public/twitter.png"
+            src="/public/twitter.png"
             className="mb-5 w-4 md:w-5 min-lg:w-6"
             alt="logo"
           />{" "}
         </a>
         <a href="#">
           <img
-            src="public/instagram.png"
+            src="/public/instagram.png"
             alt="logo"
             className=" w-4 md:w-5 min-lg:w-6"
           />{" "}
@@ -139,7 +139,7 @@ function SolutionSection() {
   return (
     <div className="py-10 px-8 w-full min-h-screen items-center bg-[#FDFAF6] grid grid-rows-[30rem] content-center md:grid-rows-[30rem] md:justify-self-center md:content-center lg:grid-cols-[30rem_30rem] lg:justify-self-center lg:justify-center lg:gap-5">
       <img
-        src="public/OBFINX0.jpg"
+        src="/public/OBFINX0.jpg"
         alt="solution image................"
         className="w-sm justify-self-center w-full"
       />
@@ -210,25 +210,25 @@ function Steps({ number, header, description }) {
 // ***************************************
 const cards = [
   {
-    icon: <img src="public/office.png" />,
+    icon: <img src="/public/office.png" />,
     name: "Neurmiog Clinic",
     description:
       "This program you are trained to improve your stregth through many",
   },
   {
-    icon: <img src="public/home.png" />,
+    icon: <img src="/public/home.png" />,
     name: "Pthology Clinic",
     description:
       "This program you are trained to improve your stregth through many",
   },
   {
-    icon: <img src="public/secure.png" />,
+    icon: <img src="/public/secure.png" />,
     name: "Patiliartic Clinic",
     description:
       "This program you are trained to improve your stregth through many",
   },
   {
-    icon: <img src="public/health-insurance.png" />,
+    icon: <img src="/public/health-insurance.png" />,
     name: "Health clinic",
     description:
       "This program you are trained to improve your stregth through many",
