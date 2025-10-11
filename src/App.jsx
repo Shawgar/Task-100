@@ -34,21 +34,21 @@ function Hero() {
       <div className="absolute bottom-6 md:bottom-8 min-lg:bottom-10 left-5 md:left-8 min-lg:left-12">
         <a href="#">
           <img
-            src="../public/facebook.png"
+            src="public/facebook.png"
             className="mb-5 w-4 md:w-5 min-lg:w-6 "
             alt="logo"
           />{" "}
         </a>
         <a href="#">
           <img
-            src="../public/twitter.png"
+            src="public/twitter.png"
             className="mb-5 w-4 md:w-5 min-lg:w-6"
             alt="logo"
           />{" "}
         </a>
         <a href="#">
           <img
-            src="../public/instagram.png"
+            src="public/instagram.png"
             alt="logo"
             className=" w-4 md:w-5 min-lg:w-6"
           />{" "}
