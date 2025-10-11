@@ -140,7 +140,7 @@ function SolutionSection() {
     <div className="py-10 px-8 w-full min-h-screen items-center bg-[#FDFAF6] grid grid-rows-[30rem] content-center md:grid-rows-[30rem] md:justify-self-center md:content-center lg:grid-cols-[30rem_30rem] lg:justify-self-center lg:justify-center lg:gap-5">
       <img
         src="public/OBFINX0.jpg"
-        alt="leader piqli "
+        alt="solution image"
         className="w-sm justify-self-center w-full"
       />
 
