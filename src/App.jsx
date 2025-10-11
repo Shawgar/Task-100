@@ -167,10 +167,10 @@ function SolutionSection() {
         </ul>
 
         <div className="flex gap-9 md:gap-15 lg:gap-20 mt-5">
-          <button className="bg-[#EF7722] py-2 px-7 font-medium text-base rounded-md text-white lg:px-8  lg:font-medium">
+          <button className="bg-[#EF7722] py-2 px-7 font-medium text-base rounded-md text-white lg:px-8  lg:font-medium shadow-[0_8px_15px_-3px_#EF7722]">
             Get Started
           </button>
-          <button className="bg-[#EF7722] py-2 px-7 font-medium text-base rounded-md text-white lg:px-8  lg:font-medium">
+          <button className="border-3 border-[#EF7722] py-2 px-7 font-medium text-base rounded-md text-[#EF7722] lg:px-8  lg:font-medium">
             Read More
           </button>
         </div>
