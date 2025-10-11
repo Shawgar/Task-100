@@ -139,12 +139,12 @@ function SolutionSection() {
   return (
     <div className="py-10 px-8 w-full min-h-screen items-center bg-[#FDFAF6] grid grid-rows-[30rem] content-center md:grid-rows-[30rem] md:justify-self-center md:content-center lg:grid-cols-[30rem_30rem] lg:justify-self-center lg:justify-center lg:gap-5">
       <img
-        src="../public/OBFINX0.jpg"
+        src="public/OBFINX0.jpg"
         alt="leader piqli "
         className="w-sm justify-self-center w-full"
       />
 
-      <div className="flex flex-col items-center md:flex flex-col items-center lg:items-start lg:col-start-2">
+      <div className="flex flex-col items-center md:flex flex-col items-center lg:items-start row-start-1 lg:col-start-2">
         <h2 className="font-bold text-3xl tracking-wide capitalize mb-2 lg:text-4xl">
           simple
           <span className="text-[#EF7722]"> solutions!</span>
@@ -187,7 +187,7 @@ function Steps({ number, header, description }) {
           {number}
         </span>
 
-        {number === 4 ? (
+        {number === steps.length - 1 ? (
           ""
         ) : (
           <span className="absolute top-full left-1/2 transform -translate-x-1/2">
@@ -210,25 +210,25 @@ function Steps({ number, header, description }) {
 // ***************************************
 const cards = [
   {
-    icon: <img src="../public/office.png" />,
+    icon: <img src="public/office.png" />,
     name: "Neurmiog Clinic",
     description:
       "This program you are trained to improve your stregth through many",
   },
   {
-    icon: <img src="../public/home.png" />,
+    icon: <img src="public/home.png" />,
     name: "Pthology Clinic",
     description:
       "This program you are trained to improve your stregth through many",
   },
   {
-    icon: <img src="../public/secure.png" />,
+    icon: <img src="public/secure.png" />,
     name: "Patiliartic Clinic",
     description:
       "This program you are trained to improve your stregth through many",
   },
   {
-    icon: <img src="../public/health-insurance.png" />,
+    icon: <img src="public/health-insurance.png" />,
     name: "Health clinic",
     description:
       "This program you are trained to improve your stregth through many",
@@ -237,11 +237,14 @@ const cards = [
 
 function HealthSection() {
   return (
-    <div className="relative w-full py-40 bg-[#E7D3D3] ">
-      <div className="absolute top-[5%] left-1/2 -translate-x-1/2 h-[90%] w-[90%]  md:-translate-x-1/2 md:w-[95%] md:h-[85%] bg-[#0DB561] rounded-2xl z-0"></div>
-      <div className="relative w-[80%] md:w-[85%] bg-transparent m-auto flex flex-col items-center gap-10 z-10">
-        <div className="grid grid-rows-1 w-[100%] h-[13rem] gap-2  md:grid-cols-3 md:gap-[2rem]">
-          <h2 className="tracking-wide self-center font-bold text-4xl lg:text-3xl xl:text-4xl text-white capitalize">
+    <div className="relative w-full py-40 md:py-25 bg-[#E7D3D3] ">
+      <div className="absolute top-[8%] left-1/2 -translate-x-1/2 h-[90%] w-[90%]  md:-translate-x-1/2 md:w-[95%] md:h-[93%] lg:h-[50%] bg-[#0DB559] rounded-2xl z-0 overflow-hidden ">
+        <span className="max-md:hidden absolute right-[-20rem] rounded-full border-[4rem] border-[#0DB580] w-[45rem] h-[45rem]  "></span>
+        <span className="absolute top-[-20rem] left-[-10rem] rounded-full bg-[#0DB580] w-[35rem] h-[35rem]  "></span>
+      </div>
+      <div className="relative w-[80%] md:w-[85%] bg-transparent m-auto flex flex-col gap-10 z-10">
+        <div className="grid grid-rows-1 w-[100%] gap-2  md:grid-cols-3 md:gap-[2rem]">
+          <h2 className="tracking-wide self-center font-bold text-2xl lg:text-3xl xl:text-4xl text-white capitalize">
             service for your health
           </h2>
           <p className="self-center mb-6 text-white font-light text-sm md:mb-0  lg:mb-0 lg:text-lg lg:font-medium lg:tracking-wider">
@@ -251,11 +254,11 @@ function HealthSection() {
           <button
             className="justify-self-start md:justify-self-end md:self-center 
             bg-white rounded-xl 
-            text-sm md:text-md lg:text-lg
+            text-sm md:text-md
               py-[0.5rem] 
               px-[2rem] md:px-[0.9rem]
-                h-[3rem] xl:h-[4rem] [1544]:h-[3rem] 
-            w-[60%] md:w-[90%] lg:w-[75%] "
+                h-[3rem] xl:h-[3rem] [1544]:h-[3rem] 
+            w-[60%] md:w-[90%] lg:w-[75%]  "
           >
             Book an Appointment
           </button>
@@ -273,7 +276,7 @@ function HealthSection() {
 
 function Cards({ img, name, desc }) {
   return (
-    <div className="p-6 w-[100%] h-[19rem] rounded-2xl bg-white">
+    <div className="p-6 w-[90%] h-[19rem] rounded-2xl bg-white">
       <div className="py-9">
         <span className="block mb-3">{img} </span>
         <h3 className="capitalize mb-6 font-bold tracking-wide text-xl xl:text-xl ">
