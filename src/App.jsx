@@ -6,6 +6,7 @@ export default function App() {
       <Hero />
       <SolutionSection />
       <HealthSection />
+      <LastSection />
     </div>
   );
 }
@@ -66,6 +67,54 @@ function Hero() {
     </div>
   );
 }
+
+// function Icons(){
+//   return(
+//     <div className="absolute bottom-6 md:bottom-8 min-lg:bottom-10 left-5 md:left-8 min-lg:left-12">
+//     <a href="#">
+//       <img
+//         src="/facebook.png"
+//         className="mb-5 w-4 md:w-5 min-lg:w-6 "
+//         alt="logo"
+//       />{" "}
+//     </a>
+//     <a href="#">
+//       <img
+//         src="/twitter.png"
+//         className="mb-5 w-4 md:w-5 min-lg:w-6"
+//         alt="logo"
+//       />{" "}
+//     </a>
+//     <a href="#">
+//       <img
+//         src="/instagram.png"
+//         alt="logo"
+//         className=" w-4 md:w-5 min-lg:w-6"
+//       />{" "}
+//     </a>
+//   </div>
+//   )
+// }
+
+// function Tura() {
+//   return (
+//     <div className="min-h-screen w-full">
+//       <p className=" text-white uppercase text-xs md:text-sm font-light tracking-widest absolute -translate-x-[4.5rem] left-1/2 md:left:1/2 min-lg:left-2/4 min-lg:-translate-x-[7rem] top-1/3  md:top-1/3 min-lg:top-1/3  ">
+//         i am
+//       </p>
+//       <h1 className="text-white uppercase text-8xl md:text-8xl lg:text-9xl font-bold tracking-wide absolute left-1/2 -translate-x-1/2 translate-y-1/2 top-1/3 ">
+//         tura
+//       </h1>
+
+//       <p className="text-white uppercase text-sm font-light tracking-widest absolute top-1/2 md:top-2/4 min-lg:top-3/5  left-2/4">
+//         a junior
+//       </p>
+//       <p className="uppercase text-white text-sm font-light tracking-widest absolute top-1/2 md:top-2/4 min-lg:top-3/5  left-2/4 translate-y-7">
+//         web developer
+//       </p>
+//     </div>
+//   );
+// }
 
 function Nav() {
   return (
@@ -187,7 +236,7 @@ function Steps({ number, header, description }) {
           {number}
         </span>
 
-        {number === steps.length - 1 ? (
+        {number === steps.length ? (
           ""
         ) : (
           <span className="absolute top-full left-1/2 transform -translate-x-1/2">
@@ -244,7 +293,7 @@ function HealthSection() {
       </div>
       <div className="relative w-[80%] md:w-[85%] bg-transparent m-auto flex flex-col gap-10 z-10">
         <div className="grid grid-rows-1 w-[100%] gap-2  md:grid-cols-3 md:gap-[2rem]">
-          <h2 className="tracking-wide self-center font-bold text-2xl lg:text-3xl xl:text-4xl text-white capitalize">
+          <h2 className="tracking-wide self-center font-bold text-3xl lg:text-4xl xl:text-5xl text-white capitalize">
             service for your health
           </h2>
           <p className="self-center mb-6 text-white font-light text-sm md:mb-0  lg:mb-0 lg:text-lg lg:font-medium lg:tracking-wider">
@@ -276,13 +325,95 @@ function HealthSection() {
 
 function Cards({ img, name, desc }) {
   return (
-    <div className="p-6 w-[90%] h-[19rem] rounded-2xl bg-white">
+    <div className="p-6 w-[100%] h-[19rem] rounded-2xl bg-white">
       <div className="py-9">
         <span className="block mb-3">{img} </span>
         <h3 className="capitalize mb-6 font-bold tracking-wide text-xl xl:text-xl ">
           {name}{" "}
         </h3>
         <p className="text-[#7A7A73] text-sm lg:text-medium">{desc} </p>
+      </div>
+    </div>
+  );
+}
+
+function LastSection() {
+  return (
+    <div className="relative bg-[radial-gradient(circle_at_top,_#3C3D37,_#1E201E)] w-full">
+      <Nav />
+
+      <div className="grid grid-cols-1 gap-10 w-1/2 place-content-center h-screen w-full">
+        <div className="mb-8 place-items-center px-10">
+          <h2 className="mb-10 text-white uppercase text-3xl tracking-wider font-bold">
+            contact
+          </h2>
+          <p className="mb-5 text-white flex justify-center items-center">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Repudiandae,soluta velit voluptatum eaque, error placeat impedit rem
+            ullam illo laborum iste, sed eveniet veniam reiciendis iure quaerat.
+          </p>
+
+          <h3 className="text-white capitalize font-bold">address</h3>
+          <p className="text-white mb-4">city, Erbil iraq</p>
+
+          <h3 className="text-white capitalize font-bold">phone</h3>
+          <p className="text-white mb-4">+960 750 115 16++</p>
+
+          <h3 className="text-white capitalize font-bold">E-mail</h3>
+          <p className="text-white">email@email.com </p>
+        </div>
+
+        <div>
+          <form action="flex flex-col">
+            <h2 className="text-white">contact form</h2>
+            <input
+              type="text"
+              placeholder="First name"
+              className="block text-white border-b-2 pb-2 text-md  "
+            />
+            <input type="text" placeholder="Last name" className="block text-white border-b-2" />
+            <input type="email" placeholder="Email@" className="block text-white" />
+            <input type="text" placeholder="Message" className="block text-white" />
+            <input
+              type="submit"
+              value="SEND MESSAGE →"
+              className="block text-white"
+            />
+          </form>
+        </div>
+      </div>
+
+      <div className="absolute bottom-6 md:bottom-8 min-lg:bottom-10 left-5 md:left-8 min-lg:left-12">
+        <a href="#">
+          <img
+            src="/facebook.png"
+            className="mb-5 w-4 md:w-5 min-lg:w-6 "
+            alt="logo"
+          />{" "}
+        </a>
+        <a href="#">
+          <img
+            src="/twitter.png"
+            className="mb-5 w-4 md:w-5 min-lg:w-6"
+            alt="logo"
+          />{" "}
+        </a>
+        <a href="#">
+          <img
+            src="/instagram.png"
+            alt="logo"
+            className=" w-4 md:w-5 min-lg:w-6"
+          />{" "}
+        </a>
+      </div>
+
+      <div className="absolute bottom-6 md:bottom-8 lg:bottom-10 right-4 md:right-8 lg:right-12">
+        <p className="uppercase text-sm lg:text-lg text-white tracking-wider font-semibold rotate-270 -translate-y-3 md:-translate-y-5 lg:-translate-y-1/2 mb-10">
+          shrikm
+        </p>
+        <p className="text-white text-xs lg:text-sm font-extralight tracking-wide rotate-270 -translate-y-5 md:-translate-y-3 lg:-translate-y-3/4 ">
+          110#34
+        </p>
       </div>
     </div>
   );
