@@ -339,12 +339,12 @@ function Cards({ img, name, desc }) {
 
 function LastSection() {
   return (
-    <div className="relative bg-[radial-gradient(circle_at_top,_#3C3D37,_#1E201E)] py-45 px-10">
+    <div className="relative bg-[radial-gradient(circle_at_top,_#3C3D37,_#1E201E)] py-35 px-15 md:py-0 ">
       <Nav />
 
-      <div className="grid grid-cols-1 gap-10 w-1/2 place-content-center h-screen w-full">
-        <div className="mb-8 place-items-center">
-          <h2 className="mb-10 text-white uppercase text-3xl tracking-wider font-bold">
+      <div className="grid grid-cols-1 md:grid-cols-2 w-1/2 place-content-center h-screen w-full">
+        <div className="p-10 mb-8 place-items-center md:w-[80%] md:mb-0 md:justify-self-center md:items-center ">
+          <h2 className="mb-8 text-white uppercase text-3xl tracking-wider font-bold">
             contact
           </h2>
           <p className="mb-5 text-white flex justify-center items-center">
@@ -364,7 +364,7 @@ function LastSection() {
         </div>
 
         <div className="flex justify-center">
-          <form className="flex flex-col justify-center items-center w-[85%] border-2 border-white p-10">
+          <form className="flex flex-col justify-center items-center w-[85%] p-10v shadow-[-15px_10px_25px_rgba(0,0,0,0.3),_5px_6px_15px_rgba(0,0,0,0.3)] ">
             <h2 className="mb-8  w-[90%] flex justify-center uppercase tracking-widest text-white text-3xl font-bold">
               contact form
             </h2>
@@ -386,7 +386,7 @@ function LastSection() {
             <input
               type="text"
               placeholder="Message"
-              className="block mb-5 text-white border-b-2 pb-2 text-md  w-[90%]"
+              className="block mb-10 text-white border-b-2 pb-2 text-md  w-[90%]"
             />
             <input
               type="submit"
