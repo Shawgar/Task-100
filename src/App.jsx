@@ -286,7 +286,7 @@ const cards = [
 
 function HealthSection() {
   return (
-    <div className="relative w-full py-40 md:py-25 bg-[#E7D3D3] ">
+    <div className="relative py-40 md:py-25 bg-[#E7D3D3] ">
       <div className="absolute top-[8%] left-1/2 -translate-x-1/2 h-[90%] w-[90%]  md:-translate-x-1/2 md:w-[95%] md:h-[93%] lg:h-[50%] bg-[#0DB559] rounded-2xl z-0 overflow-hidden ">
         <span className="max-md:hidden absolute right-[-20rem] rounded-full border-[4rem] border-[#0DB580] w-[45rem] h-[45rem]  "></span>
         <span className="absolute top-[-20rem] left-[-10rem] rounded-full bg-[#0DB580] w-[35rem] h-[35rem]  "></span>
@@ -339,11 +339,11 @@ function Cards({ img, name, desc }) {
 
 function LastSection() {
   return (
-    <div className="relative bg-[radial-gradient(circle_at_top,_#3C3D37,_#1E201E)] w-full">
+    <div className="relative bg-[radial-gradient(circle_at_top,_#3C3D37,_#1E201E)] py-45 px-10">
       <Nav />
 
       <div className="grid grid-cols-1 gap-10 w-1/2 place-content-center h-screen w-full">
-        <div className="mb-8 place-items-center px-10">
+        <div className="mb-8 place-items-center">
           <h2 className="mb-10 text-white uppercase text-3xl tracking-wider font-bold">
             contact
           </h2>
@@ -363,21 +363,35 @@ function LastSection() {
           <p className="text-white">email@email.com </p>
         </div>
 
-        <div>
-          <form action="flex flex-col">
-            <h2 className="text-white">contact form</h2>
+        <div className="flex justify-center">
+          <form className="flex flex-col justify-center items-center w-[85%] border-2 border-white p-10">
+            <h2 className="mb-8  w-[90%] flex justify-center uppercase tracking-widest text-white text-3xl font-bold">
+              contact form
+            </h2>
             <input
               type="text"
               placeholder="First name"
-              className="block text-white border-b-2 pb-2 text-md  "
+              className="block mb-5 text-white border-b-2 pb-2 text-md  w-[90%] "
             />
-            <input type="text" placeholder="Last name" className="block text-white border-b-2" />
-            <input type="email" placeholder="Email@" className="block text-white" />
-            <input type="text" placeholder="Message" className="block text-white" />
+            <input
+              type="text"
+              placeholder="Last name"
+              className="block mb-5 text-white border-b-2 pb-2 text-md w-[90%]"
+            />
+            <input
+              type="email"
+              placeholder="Email@"
+              className="block mb-5 text-white border-b-2 pb-2 text-md w-[90%]"
+            />
+            <input
+              type="text"
+              placeholder="Message"
+              className="block mb-5 text-white border-b-2 pb-2 text-md  w-[90%]"
+            />
             <input
               type="submit"
               value="SEND MESSAGE →"
-              className="block text-white"
+              className="flex justify-center text-white shadow-[5px_10px_10px_rgba(0,0,0,0.3)] w-[15rem] h-[3rem]  "
             />
           </form>
         </div>
