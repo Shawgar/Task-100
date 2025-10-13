@@ -364,7 +364,7 @@ function LastSection() {
         </div>
 
         <div className="flex justify-center">
-          <form className="flex flex-col justify-center items-center w-[85%] p-10v shadow-[-15px_10px_25px_rgba(0,0,0,0.3),_5px_6px_15px_rgba(0,0,0,0.3)] ">
+          <form className="flex flex-col p-10 justify-center items-center w-[85%] p-10v shadow-[-15px_10px_25px_rgba(0,0,0,0.3),_5px_6px_15px_rgba(0,0,0,0.3)] ">
             <h2 className="mb-8  w-[90%] flex justify-center uppercase tracking-widest text-white text-3xl font-bold">
               contact form
             </h2>
